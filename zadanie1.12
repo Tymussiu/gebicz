@@ -43,3 +43,111 @@ public class SortowanieBabelkowe {
         program.wyswietl();
     }
 }
+
+
+
+
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F4F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sortowanie liczb"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#263B65"
+            android:gravity="center"
+            android:layout_marginBottom="30dp" />
+
+        <TextView
+            android:id="@+id/tvInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Podaj 10 liczb całkowitych"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etNumbers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Np. 5, 12, -3, 8, 1, 7, 4, 9, 2, 6"
+            android:inputType="text"
+            android:minHeight="60dp"
+            android:padding="12dp"
+            android:backgroundTint="#4267B2"
+            android:textSize="16sp"
+            android:gravity="top|start"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sortuj"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4267B2"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wyczyść"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#687386"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:id="@+id/tvResultTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wynik sortowania:"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#263B65"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tutaj pojawią się posortowane liczby."
+            android:textSize="17sp"
+            android:textColor="#222222"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:minHeight="60dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="15sp"
+            android:textColor="#D32F2F"
+            android:gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
